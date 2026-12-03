@@ -4,7 +4,11 @@
 >
 > **Versión Python v1.4.0:** [Descargar el código completo en ZIP](https://github.com/crinconlab/filter-curve-digitizer/archive/refs/tags/v1.4.0.zip) · [Instrucciones de instalación en español](#español-descargar-e-instalar-la-versión-python)
 
-**Version 1.4.0 · Windows x64, macOS Intel / Apple Silicon, Linux x86_64 AppImage · Python source**
+**Version 1.4.0 · Windows via Python, macOS Intel / Apple Silicon, Linux x86_64 AppImage · Python source**
+
+> **Windows:** The standalone EXE download is temporarily suspended. [Install from Python source instead](#run-from-python-source-windows-macos-or-linux).
+>
+> **Windows (ES):** La descarga del EXE está suspendida temporalmente. [Instala la versión Python](#español-descargar-e-instalar-la-versión-python).
 
 Digitize colour-coded filter transmission curves from manufacturers' charts, then export wavelength and transmission data for PixInsight FilterManager or Siril SPCC.
 
@@ -27,7 +31,7 @@ Developed by **Carlos Rincón**, a PixInsight CPD. Filter Curve Digitizer is an 
 >
 > **macOS:** First try opening `Filter Curve Digitizer.app`. If blocked, open **System Settings → Privacy & Security** and look for **Open Anyway** near the blocked app notice. Confirm the prompt. The wording and availability depend on your macOS version. Do not disable Gatekeeper globally.
 >
-> **Windows:** SmartScreen may report an unknown publisher. Verify the download before deciding whether to proceed; do not disable SmartScreen globally.
+> **Windows:** The standalone EXE download is temporarily suspended. If you already have the unsigned executable, SmartScreen may report an unknown publisher. Do not disable SmartScreen or bypass a security warning. Use the Python installation instructions below.
 
 ## Contents
 
@@ -49,17 +53,17 @@ Developed by **Carlos Rincón**, a PixInsight CPD. Filter Curve Digitizer is an 
 
 ## Download and installation
 
-Download the appropriate asset from [GitHub Releases](https://github.com/crinconlab/filter-curve-digitizer/releases). Use the version and architecture matching your computer. See [v1.4 release notes](.github/RELEASE_NOTES_v1.4.md) for changes and limitations.
+For macOS and Linux, download the appropriate asset from [GitHub Releases](https://github.com/crinconlab/filter-curve-digitizer/releases). Use the version and architecture matching your computer. See [v1.4 release notes](.github/RELEASE_NOTES_v1.4.md) for changes and limitations.
 
 | Platform | v1.4 download |
 | --- | --- |
-| Windows (x64) | `Filter-Curve-Digitizer-v1.4-Windows-x64.exe` |
+| Windows (x64) | Standalone EXE download temporarily suspended. [Install from Python source](#run-from-python-source-windows-macos-or-linux). |
 | macOS Intel | `Filter-Curve-Digitizer-v1.4-macOS-Intel.zip` |
 | macOS Apple Silicon / M-series | `Filter-Curve-Digitizer-v1.4-macOS-Apple-Silicon.zip` |
 | Linux x86_64 (beta) | `Filter-Curve-Digitizer-v1.4-Linux-x86_64.AppImage` |
 | Python source (Windows / macOS / Linux) | [Complete v1.4.0 source ZIP](https://github.com/crinconlab/filter-curve-digitizer/archive/refs/tags/v1.4.0.zip) · [Setup instructions](#run-from-python-source-windows-macos-or-linux) |
 
-**Windows:** Download the EXE and open it. The application is unsigned: review the Security notice before proceeding past any publisher warning.
+**Windows:** Use the [Python source installation instructions](#run-from-python-source-windows-macos-or-linux) while the standalone EXE download is suspended.
 
 **macOS:** Extract the ZIP, then open `Filter Curve Digitizer.app`. Select Intel or Apple Silicon according to your processor. The application is not notarized; follow the Security notice if macOS blocks it.
 
@@ -282,7 +286,7 @@ You must first complete the seven clicks and click **Extract curve**. If the ext
 Check the Python installation, Tkinter support, and install dependencies with `python3 -m pip install -r requirements.txt`.
 
 **Windows warns about an unknown publisher.**  
-The executable is unsigned. Confirm its source before running it.
+The standalone executable is unsigned and its download is temporarily suspended. Use the [Python source installation instructions](#run-from-python-source-windows-macos-or-linux) rather than bypassing warnings.
 
 ## Limitations and data quality
 
@@ -304,7 +308,7 @@ The private repository contains `.github/workflows/windows-exe.yml`. It uses **G
 
 To create a new build, open **Actions → Build Windows EXE (Nuitka) → Run workflow** and select the correct branch. New pushes to the script, icon, requirements, or workflow can also trigger builds. The resulting ZIP is under **Artifacts** on a successful run. Artifacts are temporary; source commits remain available.
 
-The Windows build is **not** a public GitHub Release. An Intel macOS `.app` build is available privately through GitHub Actions.
+The published v1.4.0 Windows executable remains listed in GitHub Releases, but the standalone EXE download is temporarily suspended on the project website. The recommended installation path on Windows is Python source. An Intel macOS `.app` build is available privately through GitHub Actions.
 
 ## Credits, license and changelog
 
